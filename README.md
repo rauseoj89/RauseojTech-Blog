@@ -1,27 +1,26 @@
 # RauseojTech Blog
 
-Welcome to the official repository for **RauseojTech**. This space serves as the hub for my technical projects, IT documentation, and experiments with modern technology.
+Welcome to the official repository for **RauseojTech**. This space serves as the public hub for my technical articles, reference architectures, code snippets, and infrastructure experiments.
 
-## About
-
-This blog explores the practical side of IT. As technology evolves, I share my journey in building resilient systems, simplifying infrastructure, and learning how to manage complex setups effectively.
-
-## Key Focus Areas
-
-* **IT Infrastructure:** Building robust home lab environments, managing servers, and exploring networking.
-
-* **Automation & Efficiency:** Using scripting and tools to streamline repetitive tasks and reduce manual labor.
-
-* **Best Practices:** Learning the "why" and "how" behind system architecture, security standards, and maintainable project design.
-
-## Connect
-
-You can find all of my published articles and deep dives at:
-👉 [**rauseojtech.com**](https://rauseojtech.com)
-
-## Community & Discussions
-
-I use the [**Discussions**](https://github.com/YourUsername/RauseojTech-Blog/discussions) tab in this repository to talk through common IT challenges and troubleshooting. If you’re working on similar projects, feel free to jump into the conversation!
+> [!NOTE]
+> **Infrastructure Upgrade in Progress:** Live origin hosting at [rauseojtech.com](https://rauseojtech.com/) is temporarily in maintenance mode while server hardware transitions. Full article notes, companion scripts, and technical discussions remain active right here in this repository.
 
 ---
-*Built with curiosity and a focus on practical, maintainable systems.*
+
+## About
+This blog explores the practical side of modern infrastructure and intelligent automation. I share real-world notes on building resilient self-hosted systems, designing reproducible AI agent workflows, and enforcing strict security guardrails across full-stack architectures.
+
+## Key Focus Areas
+- **AI Agents & MCP Workflows:** Designing Model Context Protocol (MCP) servers, Spec-Driven Development (SDD) blueprints, and local LLM orchestration (`llama.cpp`, Gemini, Antigravity).
+- **Infrastructure & Self-Hosting:** Architecting resilient home-lab and production environments with TrueNAS (`ZFS`), Linux, Docker Compose, PostgreSQL, and Cloudflare Tunnels/Pages.
+- **Automation & Efficiency:** Writing modular scripts, SOPs, and tooling to eliminate manual operational overhead.
+- **Security & Architecture:** Applying defense-in-depth principles, STRIDE threat modeling, strict Content Security Policies (CSP), and OWASP API1 (IDOR/BOLA) protections.
+
+## Connect & Explore
+- **Website & Blog:** [rauseojtech.com](https://rauseojtech.com/) *(returning soon from infrastructure maintenance)*
+- **GitHub Profile & Blueprints:** [@rauseoj89](https://github.com/rauseoj89) (`Agy-Skills`, `Agy-MCP`)
+- **Community & Discussions:** Use the [**Discussions**](https://github.com/rauseoj89/RauseojTech-Blog/discussions) tab in this repository to share feedback, ask questions, or troubleshoot similar infrastructure and AI agent setups.
+
+---
+
+*Built with curiosity and a focus on practical, security-hardened systems.*
